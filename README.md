@@ -28,6 +28,11 @@ Docker and Nginx for deployment, Playwright for end-to-end tests, and Cloudflare
 
 ## Stack
 
-Laravel · Vue 3 · TypeScript · Pinia · Tailwind CSS · MySQL · Docker · Nginx · Playwright
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cphp%2Cvue%2Cts%2Ctailwind%2Cmysql%2Cdocker%2Cnginx&theme=dark">
+  <img src="https://skillicons.dev/icons?i=laravel%2Cphp%2Cvue%2Cts%2Ctailwind%2Cmysql%2Cdocker%2Cnginx&theme=light" alt="Laravel, PHP, Vue, TypeScript, Tailwind CSS, MySQL, Docker, Nginx">
+</picture>
+
+<sub>Also: Pinia, Sanctum, Playwright</sub>
 
 > Source code is private. This repository is a project overview.
