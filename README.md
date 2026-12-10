@@ -4,7 +4,7 @@ Mosque management platform. Each mosque registers, gets its own panel, and keeps
 
 ![SIMAJID](assets/preview.png)
 
-**Role** Solo developer (backend, web, admin) · **Status** In progress
+**Role** Solo developer (backend, web, admin) · **Status** Live, in active development · **Site** [simajid.org](https://simajid.org)
 
 ## Features
 
