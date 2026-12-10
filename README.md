@@ -2,7 +2,7 @@
 
 Mosque management platform. Each mosque registers, gets its own panel, and keeps its finances, zakat, qurban, and waqf records in one place. A separate admin console runs the platform.
 
-<!-- TODO: add assets/preview.png -->
+![SIMAJID](assets/preview.png)
 
 **Role** Solo developer (backend, web, admin) · **Status** In progress
 
